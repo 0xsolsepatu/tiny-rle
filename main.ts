@@ -1,1 +1,1 @@
-import fs from"fs";let p="/input/",f=fs.readdirSync(p)[0],s=fs.readFileSync(p+f,"utf8");fs.writeFileSync("/output/"+f.slice(0,-2)+"out",s.replace(/.*\n/,"").replace(/(.)\1*/g,(m,c)=>m.length+c))
+import fs from"fs";let d="/input/",n=fs.readdirSync(d)[0],t=fs.readFileSync(d+n)+"",o=t.replace(/.*\n/,"").replace(/(.)\1*/g,(r,c)=>r.length+c);fs.writeFileSync(`/output/${n.slice(0,-2)}out`,o)
